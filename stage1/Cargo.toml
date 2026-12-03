@@ -1,0 +1,19 @@
+[package]
+name = "stage1"
+version = "0.1.0"
+edition.workspace = true
+
+[[bin]]
+name = "stage1"
+path = "src/stage1.rs"
+test = false
+
+[features]
+default = []
+load-stage2 = []
+
+[dependencies]
+bootdefs.workspace = true
+
+[lints]
+workspace = true
