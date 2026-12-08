@@ -7,3 +7,6 @@ transparency. Issues and PRs are not accepted: post them to
 the upstream repository instead.
 
 See [BUILDING.md](BUILDING.md) for how to build reproducibly.
+
+See [upstream_commit.txt](upstream_commit.txt) for the upstream commit ID this
+fork is based on.
